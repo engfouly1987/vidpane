@@ -1,0 +1,5 @@
+Vidpane shows the YouTube mobile website in a small window that stays on top of your other programs.
+
+Vidpane is a free, open-source, independent and unofficial app by AF4AI (af4ai.com). It is not made by, affiliated with or endorsed by YouTube or Google. YouTube is a trademark of Google LLC.
+
+You sign in on Google's own page. Your sign-in stays on this PC and is deleted when you remove Vidpane.
